@@ -1,0 +1,4 @@
+id,title,description,Project_Email,created_at,updated_at
+1,E-Commerce Platform Modernization,Migrating legacy e-commerce system to microservices architecture with cloud deployment,project1@company.com,15-11-2025 09:00,16-11-2025 11:00
+2,Cloud Infrastructure Migration,Moving on-premises infrastructure to AWS cloud with zero-downtime migration strategy,project2@company.com,17-11-2025 13:00,18-11-2025 23:00
+3,Mobile App Development,Building cross-platform mobile application for iOS and Android with real-time features,project3@company.com,19-11-2025 17:00,21-11-2025 07:00
